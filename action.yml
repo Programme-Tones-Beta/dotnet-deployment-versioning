@@ -32,3 +32,5 @@ inputs:
 runs:
   using: 'node20'
   main: 'dist/index.js'
+  - name: version-net
+  uses: vakus/dotnet-deployment-versioning@v1.4.0
